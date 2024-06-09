@@ -1,1 +1,5 @@
-Welcome to the TFG-Pokemon wiki!
+Bienvenido a la wiki del proyecto **POKEMON CHIMUELO**, una innovadora experiencia de juego desarrollada en Unity como parte del Trabajo de Fin de Grado (TFG) del ciclo formativo de Desarrollo de Aplicaciones Multiplataforma (DAM). Este proyecto, creado por José María Pérez Vázquez, se centra en reinventar el clásico mundo de Pokémon con nuevas mecánicas, historias y personajes, todo ello bajo un entorno de desarrollo moderno y potente como Unity.
+
+## ¿Qué es POKEMON CHIMUELO?
+
+**POKEMON CHIMUELO** es un videojuego de aventuras y rol donde los jugadores pueden explorar un mundo abierto lleno de criaturas únicas, conocidas como Pokémon, con las cuales pueden interactuar, capturar y entrenar. Inspirado en la popular franquicia de Pokémon, este juego busca ofrecer una nueva perspectiva con gráficos en 2D, dinámicas de juego mejoradas y una narrativa envolvente.
