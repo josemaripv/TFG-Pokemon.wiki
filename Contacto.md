@@ -1,4 +1,4 @@
-Si tienes alguna pregunta, sugerencia o comentario sobre **POKEMON CHIMUELO**, no dudes en ponerte en contacto con nosotros:
+Si tienes alguna pregunta, sugerencia o comentario sobre **POKEMON CHIMUELO**, no dudes en ponerte en contacto conmigo:
 
 - Correo electrónico: [josemaria.pev@gmail.com](josemaria.pev@gmail.com)
 - Redes Sociales:
