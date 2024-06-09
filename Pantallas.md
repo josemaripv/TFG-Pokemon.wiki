@@ -1,37 +1,39 @@
 ## Pantalla de Inicio
 
-![Pantalla de Inicio](img/intro.png)
+![Pantalla de Inicio](https://github.com/josemaripv/TFG-Pokemon/blob/main/img/intro.png?raw=true)
 
 ## Mapa princial
 
-![Pantalla de Inicio](img/Mapa.png)
+![Mapa](https://github.com/josemaripv/TFG-Pokemon/assets/119126303/31bd14ca-cabd-455f-bd3c-0566dbe4bc76)
+
+
 
 ## Escena Casa
 
-![Pantalla de Inicio](img/Casa.png)
+![Casa](https://github.com/josemaripv/TFG-Pokemon/blob/main/img/Casa.png?raw=true)
 
 ## Escena Centro Pokemon
 
-![Pantalla de Inicio](img/centroPokemon.png)
+![CentroPokemon](https://github.com/josemaripv/TFG-Pokemon/blob/main/img/centroPokemon.png?raw=true)
 
 ## Escena Gimnasio
 
-![Pantalla de Inicio](img/gym.png)
+![Gimnasio](https://github.com/josemaripv/TFG-Pokemon/blob/main/img/gym.png?raw=true)
 
 ## Escena Laboratorio
 
-![Pantalla de Inicio](img/laboratorio.png)
+![Lab](https://github.com/josemaripv/TFG-Pokemon/blob/main/img/laboratorio.png?raw=true)
 
 ## Escena Combate Pokemon
 
-![Pantalla de Inicio](img/combate.png)
+![Battle](https://github.com/josemaripv/TFG-Pokemon/blob/main/img/combate.png?raw=true)
 
 ## Escena Combate Entrenador
 
-![Pantalla de Inicio](img/combateTrainer.png)
+![Trainer](https://github.com/josemaripv/TFG-Pokemon/blob/main/img/combateTrainer.png?raw=true)
 
 ## Escena Game Over
 
-![Pantalla de Inicio](img/gameover.png)
+![GameOver](https://github.com/josemaripv/TFG-Pokemon/blob/main/img/gameover.png?raw=true)
 
 
