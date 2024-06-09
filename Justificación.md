@@ -1,1 +1,13 @@
-.
+El desarrollo de **POKEMON CHIMUELO** se fundamenta en diversas razones que respaldan su relevancia e importancia tanto en el ámbito académico como en el mundo de los videojuegos:
+
+1. **Aprendizaje Práctico:** El desarrollo de un videojuego completo como parte de un Trabajo de Fin de Grado (TFG) proporciona una oportunidad única para aplicar los conocimientos teóricos adquiridos a lo largo del ciclo formativo de Desarrollo de Aplicaciones Multiplataforma (DAM). Este proyecto permite al desarrollador poner en práctica habilidades de programación, diseño de juegos y gestión de proyectos en un entorno realista y desafiante.
+
+2. **Experiencia en Desarrollo de Videojuegos:** El campo del desarrollo de videojuegos es uno de los sectores más dinámicos y emocionantes de la industria del software. **POKEMON CHIMUELO** ofrece una plataforma para que el desarrollador adquiera experiencia práctica en todas las etapas del desarrollo de un juego, desde la concepción y planificación hasta la implementación y prueba.
+
+3. **Contribución a la Comunidad de Jugadores:** La franquicia de Pokémon tiene una base de seguidores apasionados en todo el mundo, y **POKEMON CHIMUELO** busca contribuir a este vibrante ecosistema ofreciendo una experiencia de juego única y emocionante. Al proporcionar a los jugadores una nueva forma de interactuar con el mundo de Pokémon, el proyecto busca enriquecer la comunidad de jugadores y promover el intercambio de ideas y experiencias entre los fanáticos de la franquicia.
+
+4. **Potencial para la Innovación:** Aunque **POKEMON CHIMUELO** se basa en los elementos fundamentales de la franquicia Pokémon, también representa una oportunidad para la innovación y la experimentación en el campo de los videojuegos. A través de nuevas mecánicas de juego, diseños creativos y narrativas envolventes, el proyecto busca ofrecer una experiencia fresca y emocionante que pueda resonar con los jugadores de todas las edades y antecedentes.
+
+5. **Demostración de Competencias y Habilidades:** El desarrollo y la finalización exitosa de un proyecto tan ambicioso como **POKEMON CHIMUELO** sirven como prueba tangible de las competencias y habilidades del desarrollador en el campo del desarrollo de software y de videojuegos. Esta experiencia práctica puede ser invaluable para futuras oportunidades académicas y profesionales, proporcionando al desarrollador una ventaja competitiva en el mercado laboral.
+
+En resumen, el proyecto **POKEMON CHIMUELO** está justificado por su contribución al aprendizaje práctico, la experiencia en desarrollo de videojuegos, la comunidad de jugadores, el potencial de innovación y la demostración de competencias y habilidades del desarrollador. Al combinar todos estos aspectos, el proyecto se presenta como una empresa valiosa y significativa tanto a nivel educativo como en el mundo de los videojuegos.
