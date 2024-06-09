@@ -1,0 +1,6 @@
+El desarrollo de **POKEMON CHIMUELO** se ha realizado utilizando las siguientes tecnologías:
+
+- **Unity:** Plataforma de desarrollo de juegos multiplataforma utilizada para crear la base del juego, gestionar gráficos, física y sonido.
+- **C#:** Lenguaje de programación utilizado en Unity para la lógica del juego, scripts y comportamientos de los objetos.
+- **Git y GitHub:** Git es un sistema de control de versiones utilizado para gestionar y colaborar en el desarrollo del juego, permitiendo un seguimiento de cambios y una gestión de código eficientes. GitHub, por su parte, es una plataforma de alojamiento de código utilizada para almacenar el repositorio del proyecto y facilitar la colaboración entre desarrolladores.
+- **Visual Studio Community:** Entorno de desarrollo integrado (IDE) utilizado para escribir, editar y depurar el código de C# del juego. Visual Studio Community proporciona herramientas poderosas para el desarrollo de aplicaciones, incluyendo características específicas para trabajar con Unity.
