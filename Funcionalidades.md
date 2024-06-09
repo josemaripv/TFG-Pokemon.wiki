@@ -6,4 +6,10 @@
 
 4. **Historia Envuelta:** **POKEMON CHIMUELO** cuenta con una narrativa emocionante y envolvente que guía a los jugadores a través del mundo del juego mientras descubren sus secretos y enfrentan desafíos únicos.
 
-Estas funcionalidades proporcionan una amplia gama de experiencias de juego para los jugadores, desde la exploración del mapa y las batallas Pokémon hasta la narrativa envolvente y la estrategia de combate.
+5. **Guardado y Carga del Juego:** Los jugadores pueden guardar su progreso en cualquier momento y cargarlo posteriormente para continuar su aventura desde el mismo punto.
+
+6. **Menú Pokémon:** Los jugadores tienen acceso a un menú donde pueden ver a todos los Pokémon que tienen en su equipo junto a la salud del mismo.
+
+7. **Sistema de Curación de Pokémon:** Los jugadores pueden acceder a puntos de curación distribuidos en el mapa, como centros Pokémon, para curar a sus Pokémon y restaurar su salud después de las batallas.
+
+8. **Interacción con Pokémon de Entrenadores:** Los jugadores pueden interactuar con los Pokémon de otros entrenadores en el mundo del juego
