@@ -1,1 +1,7 @@
-.
+La motivación detrás de este proyecto surge de una profunda pasión por los videojuegos, particularmente por la querida franquicia de Pokémon, que ha sido una parte integral de mi vida desde mi infancia. Desde que era pequeño, he disfrutado explorando los vastos mundos de Pokémon, entrenando a mis criaturas favoritas y sumergiéndome en las emocionantes historias que ofrece este universo. La magia de Pokémon no solo radica en su jugabilidad, sino también en su capacidad para capturar la imaginación de los jugadores y llevarlos a aventuras inolvidables.
+
+Al embarcarme en este proyecto, mi objetivo es contribuir a este legado que ha sido una fuente constante de inspiración y alegría en mi vida. Quiero crear una experiencia de juego que no solo rinda homenaje a los clásicos de Pokémon, sino que también ofrezca algo nuevo y emocionante para los fans de toda la vida, así como para los nuevos jugadores que se sumergen en este mundo por primera vez.
+
+Además, este proyecto representa una oportunidad para aplicar y ampliar mis habilidades en el desarrollo de videojuegos, especialmente en el entorno versátil de Unity. Al fusionar mi pasión por Pokémon con mi experiencia en desarrollo de software, espero crear un juego que no solo sea entretenido, sino también un testimonio de mi crecimiento y aprendizaje a lo largo de mi carrera académica y profesional en el campo de la informática.
+
+En resumen, la motivación detrás de **POKEMON CHIMUELO** es la combinación de mi amor por los videojuegos, mi profunda conexión con la franquicia de Pokémon y mi deseo de explorar y expandir mis habilidades en el desarrollo de software. Estoy emocionado de embarcarme en esta aventura y compartir mi visión con la comunidad de jugadores en todo el mundo.
