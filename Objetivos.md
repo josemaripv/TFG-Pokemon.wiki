@@ -1,1 +1,13 @@
-.
+El proyecto **POKEMON CHIMUELO** se ha propuesto una serie de objetivos con el fin de crear una experiencia de juego sólida y satisfactoria para los jugadores, así como para demostrar habilidades avanzadas en el desarrollo de videojuegos utilizando Unity. Los principales objetivos del proyecto son los siguientes:
+
+1. **Proporcionar una Experiencia Inmersiva y Emocionante:** El juego se esfuerza por sumergir a los jugadores en un mundo vibrante y lleno de vida, donde puedan explorar, interactuar con diversos personajes y Pokémon, y sumergirse en una emocionante narrativa llena de giros y sorpresas. El objetivo es crear una experiencia de juego que mantenga a los jugadores comprometidos y entretenidos durante horas.
+
+2. **Celebrar la Tradición de Pokémon:** Si bien **POKEMON CHIMUELO** introduce mecánicas tradicionales y elementos de juego, también se esfuerza por honrar y celebrar la rica tradición de Pokémon que ha capturado los corazones de los jugadores durante décadas. Desde los clásicos Pokémon originales hasta nuevas criaturas y regiones, el juego busca ofrecer una experiencia auténtica que resuene con los fanáticos de la franquicia.
+
+3. **Explorar las Mecánicas Tradicionales de Pokémon:** Aunque se basa en las mecánicas fundamentales de la franquicia Pokémon, **POKEMON CHIMUELO** se enfoca en profundizar y perfeccionar las mecánicas clásicas que han sido queridas por los jugadores durante décadas. Desde el entrenamiento de Pokémon hasta las batallas estratégicas, el juego ofrece una experiencia auténtica y refinada que rinde homenaje a la tradición de Pokémon.
+
+4. **Demostrar Competencias en el Desarrollo de Videojuegos con Unity:** Como parte del Trabajo de Fin de Grado (TFG) del ciclo formativo de Desarrollo de Aplicaciones Multiplataforma (DAM), **POKEMON CHIMUELO** tiene como objetivo demostrar las habilidades y competencias adquiridas por el desarrollador en el campo del desarrollo de videojuegos utilizando Unity. El proyecto sirve como una muestra de los conocimientos técnicos, la creatividad y la capacidad de resolución de problemas del desarrollador en un entorno práctico y aplicado.
+
+5. **Crear un Producto de Alta Calidad y Competitivo:** Por encima de todo, **POKEMON CHIMUELO** aspira a ser un producto de alta calidad que destaque en el competitivo mercado de los videojuegos. Esto implica no solo cumplir con los estándares de calidad establecidos por la industria, sino también superar las expectativas de los jugadores y ofrecer una experiencia de juego que sea digna de recordar y recomendar.
+
+Al perseguir estos objetivos, el equipo detrás de **POKEMON CHIMUELO** está comprometido a crear un juego que no solo entretenga a los jugadores, sino que también deje una impresión duradera en la comunidad de jugadores y en la industria del desarrollo de videojuegos en general.
