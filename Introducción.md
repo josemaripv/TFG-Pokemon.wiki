@@ -2,4 +2,4 @@ Bienvenido a la wiki del proyecto **POKEMON CHIMUELO**, una innovadora experienc
 
 ## ¿Qué es POKEMON CHIMUELO?
 
-**POKEMON CHIMUELO** es un videojuego de aventuras y rol donde los jugadores pueden explorar un mundo abierto lleno de criaturas únicas, conocidas como Pokémon, con las cuales pueden interactuar, capturar y entrenar. Inspirado en la popular franquicia de Pokémon, este juego busca ofrecer una nueva perspectiva con gráficos en 2D, dinámicas de juego mejoradas y una narrativa envolvente.
+**POKEMON CHIMUELO** es un videojuego de aventuras y rol donde los jugadores pueden explorar un mundo abierto lleno de criaturas únicas, conocidas como Pokémon, con las cuales pueden interactuar. Inspirado en la popular franquicia de Pokémon, este juego busca ofrecer una nueva perspectiva con gráficos en 2D, dinámicas de juego mejoradas y una narrativa envolvente.
