@@ -2,11 +2,8 @@
 
 ### Cómo Contribuir
 
-1. **Fork el Repositorio:**
-   - Haz clic en el botón "Fork" en la parte superior derecha de esta página para crear una copia del repositorio en tu cuenta de GitHub.
-
-2. **Clona tu Fork:**
-   - Clona tu fork localmente para que puedas trabajar en él.
-   ```bash
-   git clone https://github.com/tu-usuario/TFG-Pokemon.git
-   cd TFG-Pokemon
+1. Haz un fork del proyecto.
+2. Crea una nueva rama `git checkout -b feature/nueva-funcionalidad`.
+3. Realiza tus cambios y haz commit de los mismos `git commit -am 'Añadir nueva funcionalidad'`.
+4. Sube tus cambios a la rama `git push origin feature/nueva-funcionalidad`.
+5. Abre un Pull Request.
