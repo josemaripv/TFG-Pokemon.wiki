@@ -4,7 +4,7 @@ Todos los derechos de autor del juego **POKEMON CHIMUELO** y sus contenidos son 
 
 ### Licencia de Uso
 
-Se permite el uso no comercial y la modificación del juego con atribución adecuada a @josemaripv.
+Se permite el uso no comercial y la modificación autorizada del juego con atribución adecuada a @josemaripv.
 
 ### Uso Comercial
 
